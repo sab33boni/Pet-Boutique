@@ -1,0 +1,19 @@
+# Build Maven e file compilati Java
+target/
+*.class
+*.war
+*.jar
+*.log
+
+# Configurazioni locali IDE (Antigravity / VS Code / IntelliJ / Eclipse)
+.vscode/
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+
+# File di sistema (Windows / macOS)
+Thumbs.db
+desktop.ini
+.DS_Store
